@@ -1,0 +1,120 @@
+
+
+.leave-status-container h2 {
+  text-align: left;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Search Box Styling */
+.search-box {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.search-box input {
+  padding: 8px 12px;
+  border: 1px solid hsl(0, 100%, 5%);
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  width: 250px;
+  transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+  border-color: hsl(210, 100%, 2%);
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+}
+
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leave-table th,
+.leave-table td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+.leave-table thead {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.leave-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.leave-table tbody tr:hover {
+  background-color: #f1f7ff;
+}
+
+.status {
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.status.approved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status.rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.status.pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .leave-table thead {
+    display: none;
+  }
+
+  .leave-table,
+  .leave-table tbody,
+  .leave-table tr,
+  .leave-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .leave-table tr {
+    margin-bottom: 15px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  }
+
+  .leave-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .leave-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 45%;
+    padding-right: 10px;
+    font-weight: bold;
+    text-align: left;
+  }
+
+  .search-box {
+    justify-content: center;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+}

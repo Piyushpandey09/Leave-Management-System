@@ -1,0 +1,269 @@
+/* =======================
+   MAIN PAGE STYLES
+======================= */
+
+
+.manage-employees-container h2 {
+    display: flex;
+
+  text-align: left;
+  border-left: 6px solid #1f3a60;
+  margin-bottom: 30px;
+  color: #1f3a60;
+  font-size: 28px;
+}
+
+.top-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  max-width: 300px;
+  font-size: 16px;
+}
+
+.top-actions button {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.top-actions button:hover {
+  background-color: #2b4a67;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.employee-table th,
+.employee-table td {
+  padding: 12px 16px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.employee-table th {
+  background-color: #2b4a67;
+  color: white;
+  font-weight: 600;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 6px 10px;
+  margin: 2px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edit-btn {
+  background-color: #ffc107;
+  color: #333;
+}
+
+.edit-btn:hover {
+  background-color: #e0a800;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c82333;
+}
+
+/* Badge Styling */
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+  text-transform: capitalize;
+}
+
+/* Dynamic Post Colors */
+.badge.software-developer { background-color: #17a2b8; }
+.badge.frontend-developer { background-color: #6610f2; }
+.badge.ui-ux-designer { background-color: #fd7e14; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .top-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-input {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* =======================
+   USER APPROVAL POPUP
+======================= */
+
+/* Fullscreen Overlay */
+.employee-form-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(6px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Popup Container */
+.employee-form-popup {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 85%;
+  max-width: 1000px;
+  padding: 30px 25px 20px 25px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.25);
+  animation: slideUp 0.4s ease;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  max-height: 80vh;
+}
+
+/* Floating Close Button */
+.employee-form-popup .close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #dc3545;
+  border: none;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s ease;
+}
+
+.employee-form-popup .close-btn:hover {
+  background: #b02a37;
+  transform: scale(1.1);
+}
+
+/* Popup Heading */
+.employee-form-popup h3 {
+  text-align: center;
+  color: #1f3a60;
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* Scrollable Table Container */
+.approval-table-container {
+  flex: 1;
+  overflow-y: auto;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.05);
+}
+
+/* Approval Table */
+.approval-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.approval-table thead {
+  background: linear-gradient(to right, #2b4a67, #1f3a60);
+  color: rgb(255, 255, 255);
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.approval-table th,
+.approval-table td {
+  padding: 12px 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+.approval-table tr:nth-child(even) { background: #f8faff; }
+.approval-table tr:hover { background: #e9f2ff; }
+
+/* Approve / Reject Buttons */
+.approve-btn,
+.reject-btn {
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin: 2px;
+  transition: 0.3s ease;
+}
+
+.approve-btn { background: #28a745; color: white; }
+.approve-btn:hover { background: #218838; transform: translateY(-2px); }
+
+.cancel-btn { background: #dc3545; color: white; }
+.cancel-btn:hover { background: #b02a37; transform: translateY(-2px); }
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .employee-form-popup { width: 95%; padding: 20px; }
+  .approval-table th, 
+  .approval-table td { font-size: 12px; padding: 8px; }
+}

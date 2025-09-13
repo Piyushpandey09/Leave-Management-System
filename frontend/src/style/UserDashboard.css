@@ -1,0 +1,83 @@
+/* 🟦 User Dashboard Layout */
+.user-dashboard {
+  display: flex;
+  min-height: calc(100vh - 60px); /* below navbar */
+  background: #f8faff;
+  border-left: 6px solid #1f3a60;
+}
+
+/* 🟦 Content */
+.user-content {
+  flex: 1;
+  padding: 20px;
+  background: #f8faff;
+}
+
+/* 🟦 Sections */
+.user-section-box {
+  background: white;
+  margin-bottom: 25px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.user-section-title {
+  font-weight: 600;
+  color: #1f3a60;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* 🟦 Stats */
+.user-dashboard-stats {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.user-stat-card {
+  flex: 1 1 200px;
+  background: linear-gradient(to right, #2b4a67, #1f3a60);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.user-stat-icon {
+  font-size: 30px;
+}
+
+/* 🟦 Quick Access */
+.user-dashboard-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 15px;
+}
+
+.user-action-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 10px;
+  text-align: center;
+  color: #1f3a60;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.user-action-card:hover {
+  background: #e9f2ff;
+  transform: translateY(-3px);
+}
+
+.user-action-icon {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #2b4a67;
+}

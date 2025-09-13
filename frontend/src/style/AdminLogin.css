@@ -1,0 +1,171 @@
+.admin-login-wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* LEFT IMAGE PANEL */
+.login-left {
+  flex: 1;
+  background: oklab(98.222% -0.00797 -0.0067); /* Teal overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.login-left img {
+  max-width: 70%;
+  mix-blend-mode: multiply;
+  opacity: 0.9;
+}
+
+/* RIGHT FORM PANEL */
+.login-right {
+  flex: 1;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 40px;
+  box-shadow:  rgba(0, 0, 0, 0.05);
+}
+
+.login-right h2 {
+  color: #1f3a60;;
+  font-size: 28px;
+  margin-bottom: 30px;
+  position: relative;
+  text-align: center;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 350px;
+}
+
+/*.login-right h2::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(to right, #4b6cb7, #182848);
+  animation: underlineSlide 1.5s infinite alternate;
+}
+
+/* Optional smooth animation for underline 
+@keyframes underlineSlide {
+  0% { width: 40px; }
+  100% { width: 80px; }
+}*/
+
+/* Input Boxes */
+.input-box {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  margin-bottom: 18px;
+  border-radius: 5px;
+  padding: 10px 15px;
+}
+
+.input-box .icon {
+  color: #999;
+  margin-right: 10px;
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 15px;
+}
+
+/* Options Row */
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.login-options a {
+  color: #1f3a60;;
+  text-decoration: none;
+}
+.login-options a:hover {
+  text-decoration: underline;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  background: #1f3a60;;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+.login-btn:hover {
+  background: #006666;
+}
+
+/* OR Text */
+.or-text {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* Social Login */
+.social-login {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.social-login .google { color: #db4a39; cursor: pointer; }
+.social-login .facebook { color: #3b5998; cursor: pointer; }
+.social-login .twitter { color: #1da1f2; cursor: pointer; }
+.social-login .linkedin { color: #0e76a8; cursor: pointer; }
+
+/* Signup Text */
+.signup-text {
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
+.signup-text a {
+  color: #008080;
+  text-decoration: none;
+}
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .admin-login-wrapper {
+    flex-direction: column;
+  }
+  .login-left {
+    height: 35vh;
+  }
+  .login-right {
+    height: auto;
+    padding: 30px 20px;
+  }
+}

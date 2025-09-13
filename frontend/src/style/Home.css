@@ -1,0 +1,303 @@
+.home-container {
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero-img,
+.hero-text {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  /* Removed flex properties to avoid centering */
+}
+.hero {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.hero-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  background-color: #6ba8d1;
+  color: white;
+  flex-direction: column;
+  text-align: left; /* Changed to left alignment */
+  padding: 20px 40px; /* Added horizontal padding to balance the left position */
+  box-sizing: border-box; 
+/* Ensures padding doesn't affect width */
+}
+
+.hero-text h1 {
+  font-size: 2em;
+}
+
+.info-points {
+  margin-left: 30px; /* Slight indent for points to avoid being too far left */
+}
+
+.info-points p {
+  font-size: 1.2em;
+  margin: 20px 0;
+  display: flex;
+  align-items: center;
+    margin-bottom: 30px;
+
+}
+
+.info-points .FaHandPointRight {
+  margin-right: 10px;
+}
+
+.slide-in {
+  animation: slideIn 1s ease-in-out;
+}
+
+@keyframes slideIn {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(0); }
+}
+
+
+/*tab section*/
+
+.tab-section {
+  padding: 40px 0 0 0;
+  background: #f9fafb;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  box-sizing: border-box;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  border-bottom: 3px solid #fffdfd;
+  margin-bottom: 35px;
+  font-weight: 700;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.tabs button {
+  background: none;
+  border: none;
+  padding: 15px 30px;
+  font-size: 18px;
+  cursor: pointer;
+  color: #555;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+  border-radius: 5px 5px 0 0;
+}
+
+.tabs button:hover,
+.tabs button.active {
+  color: #0077b6;
+  border-bottom-color: #0077b6;
+  font-weight: 700;
+  background-color: #e1f0ff;
+}
+
+/* Tab Display - FULL WIDTH, NO BOX */
+.tab-display {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  box-sizing: border-box;
+  padding: 20px 60px 50px;
+  background: transparent; /* No background */
+  box-shadow: none; /* Remove any shadows */
+}
+
+/* Remove card styling here */
+.tab-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  width: 100%;
+  gap: 30px 20px;
+}
+
+/* Tab items - simple, no background or border */
+.tab-item {
+  display: flex;
+  align-items: flex-start;
+  width: 31%;
+  gap: 20px;
+  box-sizing: border-box;
+  background: transparent; /* No background */
+  padding: 0; /* No padding */
+  border-radius: 0;
+  box-shadow: none;
+  cursor: default;
+  transition: none;
+}
+
+/* Remove hover effects */
+.tab-item:hover {
+  box-shadow: none;
+  background: transparent;
+}
+
+/* Icon circle */
+.tab-icon-box {
+  background-color: #0077b6;
+  color: white;
+  width: 85px;
+  height: 85px;
+  border-radius: 50%;
+  font-size: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* Title + Description */
+.tab-item h3 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #004a8f;
+}
+
+.tab-item p {
+  font-size: 15px;
+  font-weight: 500;
+  color: hsl(0, 0%, 0%);
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .tab-item {
+    width: 48%;
+  }
+}
+
+@media (max-width: 768px) {
+  .tab-item {
+    width: 100%;
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .tab-icon-box {
+    margin-right: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 300px;
+  }
+  
+  .hero-text {
+    padding: 25px 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 1.9em;
+  }
+
+  .info-points p {
+    font-size: 1.1em;
+  }
+  
+  .tabs {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-left: 10px;
+  }
+
+  .tabs button {
+    flex-shrink: 0;
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+
+  .tab-display {
+    padding: 15px 30px 40px;
+  }
+}
+/* Workflow Section */
+.workflow-section {
+  padding: 50px 20px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.workflow-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.workflow-section h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.workflow-section p {
+  font-size: 1rem;
+  max-width: 800px;
+  margin: 0 auto 40px;
+}
+
+.workflow-steps {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.workflow-step {
+  border: 2px solid;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 150px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.workflow-step h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.workflow-step p {
+  margin: 0;
+  color: #666;
+}
+
+.workflow-arrow {
+  font-size: 2rem;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .workflow-steps {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .workflow-arrow {
+    display: none;
+  }
+
+  .workflow-step {
+    width: 100%;
+  }
+}

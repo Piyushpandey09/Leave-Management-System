@@ -1,0 +1,174 @@
+/*.user-management {
+  padding: 30px;
+  background: linear-gradient(135deg, #e0f2ff, #f8faff);
+  
+}*/
+.user-management h2 {
+   margin-bottom: 30px;
+    color: #1f3a60;
+    font-size: 28px;
+    font-weight: bold;
+    border-left: 6px solid #1f3a60;
+    padding-left: 12px;
+} 
+
+.user-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.user-controls select,
+.user-controls button {
+  padding: 8px 12px;
+  border: none;
+  background-color:  #1f3a60;
+
+  color: white;
+  border-radius: 5px;
+  align-items: left;
+
+}
+
+.user-controls button:hover {
+  background-color:  #1f3a60;
+}
+
+.user-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.user-card {
+  background-color: white;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.user-card input[type="checkbox"] {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+
+.user-card .avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 10px auto;
+  display: block;
+}
+
+.user-card h4 {
+  margin: 10px 0 5px;
+  text-align: center;
+}
+
+.user-card p {
+  margin: 2px 0;
+  font-size: 14px;
+  text-align: center;
+}
+
+.status.active {
+  color: green;
+}
+
+.status.inactive {
+  color: red;
+}
+
+.card-actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+}
+
+.card-actions button {
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.activate {
+  background-color: green;
+  color: white;
+}
+
+.deactivate {
+  background-color: orange;
+  color: white;
+}
+
+.edit-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+.pagination {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.pagination button {
+  margin: 0 4px;
+  padding: 6px 12px;
+  border: none;
+  background-color: #dee2e6;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.pagination .active {
+  background-color: #007bff;
+  color: white;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-modal {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.user-modal input, .user-modal select {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.user-modal button {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+}
+
+.user-modal .close-btn {
+  background-color: #6c757d;
+}

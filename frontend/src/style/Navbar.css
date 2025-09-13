@@ -1,0 +1,90 @@
+.site-logo {
+  height: 60px;
+  margin-right: 12px;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1f3a60;
+  padding: 8px 20px;
+  border-bottom: 2px solid #ddd;
+}
+
+.top-left {
+  display: flex;
+  align-items: center;
+}
+
+.top-right {
+  display: flex;
+  align-items: center;
+  color: hsl(0, 0%, 98%);
+font-weight: bold;
+}
+
+
+.logo-text h1 {
+  font-size: 20px;
+  margin: 0;
+  color: hsl(0, 0%, 98%);
+}
+
+.logo-text p {
+  margin: 0;
+  font-size: 12px;
+  color: hsl(0, 1%, 85%);
+}
+
+.main-nav {
+     background-color: #1f3a60;
+
+}
+
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: right;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav ul li a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+.main-nav ul li a:hover {
+  background-color: hwb(207 28% 11%);
+  transition: 0.3s;
+}
+
+.logout-button {
+  background: hsl(0, 0%, 100%);
+  color: hsl(0, 0%, 0%);
+  border: none;
+  padding: 6px 12px;
+  margin-left: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-weight: bold;
+
+}
+
+.logout-button:hover {
+  background: #b71c1c;
+}
+
+.navbar {
+  background: linear-gradient(180deg, #0d6efd, #0243a3);
+  border-radius: 0;
+}
+
+.admin-sidebar {
+  top: 0; /* start from very top */
+}

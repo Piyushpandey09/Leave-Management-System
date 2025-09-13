@@ -1,0 +1,59 @@
+.admin-settings-container {
+    max-width: 600px;
+    margin: 30px auto;
+    background: #f9f9f9;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .admin-settings-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #1a237e;
+  }
+  
+  .settings-form .setting-group {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .settings-form label {
+    flex: 1;
+    font-weight: 500;
+    color: #333;
+  }
+  
+  .settings-form input[type="number"],
+  .settings-form select {
+    flex: 1;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+  }
+  
+  .settings-form input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .save-settings-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .save-settings-btn:hover {
+    background-color: #1558b0;
+  }
+  

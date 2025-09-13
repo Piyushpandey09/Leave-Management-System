@@ -1,0 +1,26 @@
+.admin-sidebar {
+  position: relative;        /* normal flow, no sticky */
+  width: 280px;
+  background: #1f3a60;
+  display: flex;
+  flex-direction: column;
+  padding-top: 40px;
+  align-self: stretch;        /* ✅ makes it extend full height */
+}
+
+/* Sidebar Links */
+.sidebar-link {
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.sidebar-link:hover {
+  background: #2b4a67;
+  padding-left: 25px;
+}
